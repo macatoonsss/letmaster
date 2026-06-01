@@ -123,8 +123,8 @@ export default function SignIn() {
        <div className="max-w-md w-full px-6 z-10">
           <div className="text-center mb-6">
              <div className="w-16 h-16 bg-primary/10 text-primary rounded-full mx-auto mb-4 flex items-center justify-center overflow-hidden transition-all duration-500">
-                {settings.logo && (settings.logo.startsWith('http') || settings.logo.startsWith('data:')) ? (
-                  <img src={settings.logo} alt="Logo" className="w-10 h-10 object-contain" />
+                {settings.logo && (settings.logo.startsWith('http') || settings.logo.startsWith('data:') || settings.logo.startsWith('/')) ? (
+                  <img src={settings.logo} alt="Logo" className="w-full h-full object-cover" />
                 ) : (
                   <span className="material-symbols-outlined text-3xl font-variation-settings-fill-1">
                     {settings.logo || 'school'}

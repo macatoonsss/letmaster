@@ -18,7 +18,7 @@ interface BrandingContextType {
 
 export const defaultSettings: SiteSettings = {
   siteName: 'Let Mastery',
-  logo: 'school', // Material icon name or URL
+  logo: '/logoo.png', // Using actual PNG logo instead of Material icon
   primaryColor: '#00236f',
 };
 

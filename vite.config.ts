@@ -17,16 +17,46 @@ export default defineConfig(({mode}) => {
           short_name: 'LetMastery',
           description: 'Offline-capable LET Review platform',
           theme_color: '#00236f',
+          background_color: '#ffffff',
+          display: 'standalone',
+          scope: '/',
+          start_url: '/',
           icons: [
             {
-              src: '/pwa-icon.svg',
+              src: '/logoo.png',
               sizes: '192x192',
-              type: 'image/svg+xml'
+              type: 'image/png',
+              purpose: 'any'
             },
             {
-              src: '/pwa-icon.svg',
+              src: '/logoo.png',
               sizes: '512x512',
-              type: 'image/svg+xml'
+              type: 'image/png',
+              purpose: 'any'
+            },
+            {
+              src: '/logoo.png',
+              sizes: '192x192',
+              type: 'image/png',
+              purpose: 'maskable'
+            },
+            {
+              src: '/logoo.png',
+              sizes: '512x512',
+              type: 'image/png',
+              purpose: 'maskable'
+            }
+          ],
+          screenshots: [
+            {
+              src: '/logoo.png',
+              sizes: '540x720',
+              form_factor: 'narrow'
+            },
+            {
+              src: '/logoo.png',
+              sizes: '1280x720',
+              form_factor: 'wide'
             }
           ]
         },

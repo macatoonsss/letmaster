@@ -35,8 +35,8 @@ export default function Topbar({ title = 'LET Mastery' }: TopbarProps) {
   };
 
   const renderLogo = () => {
-    if (settings.logo && (settings.logo.startsWith('http') || settings.logo.startsWith('data:'))) {
-      return <img src={settings.logo} alt="Logo" className="w-6 h-6 object-contain" />;
+    if (settings.logo && (settings.logo.startsWith('http') || settings.logo.startsWith('data:') || settings.logo.startsWith('/'))) {
+      return <img src={settings.logo} alt="Logo" className="w-6 h-6 object-cover" />;
     }
     return <span className="material-symbols-outlined text-primary text-[20px] font-variation-settings-fill-1">{settings.logo || 'school'}</span>;
   };

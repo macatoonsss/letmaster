@@ -29,7 +29,7 @@ export default function Sidebar() {
   const navItems = user?.role === 'instructor' ? instructorNavItems : studentNavItems;
 
   const renderLogo = () => {
-    if (settings.logo.startsWith('http') || settings.logo.startsWith('data:')) {
+    if (settings.logo && (settings.logo.startsWith('http') || settings.logo.startsWith('data:') || settings.logo.startsWith('/'))) {
       return <img src={settings.logo} alt="Logo" className="w-full h-full object-cover" />;
     }
     return <span className="material-symbols-outlined text-[24px]">{settings.logo || 'school'}</span>;
